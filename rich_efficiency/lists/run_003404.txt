@@ -1,0 +1,3 @@
+/volatile/clas12/valla/rich_efficiency_output/run_003404.root
+/cache/clas12/rg-a/production/recon/spring2018/10.59gev/torus-1/pass1/dst/recon/003404/rec_clas_003404.evio.00000-00009.hipo
+/cache/clas12/rg-a/production/recon/spring2018/10.59gev/torus-1/pass1/dst/recon/003404/rec_clas_003404.evio.00010-00016.hipo

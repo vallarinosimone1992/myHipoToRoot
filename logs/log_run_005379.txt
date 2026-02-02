@@ -1,0 +1,37 @@
+
+Processing sidis/make_tree_25_01.cxx("RGA_fall2018_lists/list_005379.txt")...
+Reading the file list
+Reading the list of filenames RGA_fall2018_lists/list_005379.txt
+fOutName is: /volatile/clas12/valla/sidis/sidis_full_RGA_fall2018_005379.root
+HipoChain 
+The condition target_position does not exist for run 5379.
+The condition target_polarization does not exist for run 5379.
+The condition test does not exist for run 5379.
+The condition temperature does not exist for run 5379.
+The condition daq_comment does not exist for run 5379.
+The condition daq_config does not exist for run 5379.
+The condition daq_setup does not exist for run 5379.
+The condition daq_trigger does not exist for run 5379.
+TFile**		rcdb.root	
+ TFile*		rcdb.root	
+  KEY: clas12root::TRcdbVals	Run_5379;1	5379
+HipoChain::FirstFile() -1 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+The condition target_position does not exist for run 5379.
+The condition target_polarization does not exist for run 5379.
+The condition test does not exist for run 5379.
+The condition temperature does not exist for run 5379.
+The condition daq_comment does not exist for run 5379.
+The condition daq_config does not exist for run 5379.
+The condition daq_setup does not exist for run 5379.
+The condition daq_trigger does not exist for run 5379.
+HipoChain::NextFile() 0 out of 1
+HipoChain::FirstFile() 0 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/train/nSidis/nSidis_005379.hipo
+	 read 6437773 events from which 6437497 passed filtering conditions.
+HipoChain::NextFile() 1 out of 1
+HipoChain::FirstFile() 1 out of 1
+myAnalysis: Real Time = 1888.61 seconds Cpu Time = 358.25 seconds
+Data are saved in /volatile/clas12/valla/sidis/sidis_full_RGA_fall2018_005379.root
+288.457u 75.756s 31:35.31 19.2%	0+0k 42638288+3858928io 2pf+0w

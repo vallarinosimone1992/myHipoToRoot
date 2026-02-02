@@ -1,0 +1,37 @@
+
+Processing sidis/make_tree_25_01.cxx("RGA_spring2019_lists/list_006683.txt")...
+Reading the file list
+Reading the list of filenames RGA_spring2019_lists/list_006683.txt
+fOutName is: /volatile/clas12/valla/sidis/sidis_full_RGA_spring2019_006683.root
+HipoChain 
+The condition target_position does not exist for run 6683.
+The condition target_polarization does not exist for run 6683.
+The condition test does not exist for run 6683.
+The condition temperature does not exist for run 6683.
+The condition daq_comment does not exist for run 6683.
+The condition daq_config does not exist for run 6683.
+The condition daq_setup does not exist for run 6683.
+The condition daq_trigger does not exist for run 6683.
+TFile**		rcdb.root	
+ TFile*		rcdb.root	
+  KEY: clas12root::TRcdbVals	Run_6683;1	6683
+HipoChain::FirstFile() -1 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+The condition target_position does not exist for run 6683.
+The condition target_polarization does not exist for run 6683.
+The condition test does not exist for run 6683.
+The condition temperature does not exist for run 6683.
+The condition daq_comment does not exist for run 6683.
+The condition daq_config does not exist for run 6683.
+The condition daq_setup does not exist for run 6683.
+The condition daq_trigger does not exist for run 6683.
+HipoChain::NextFile() 0 out of 1
+HipoChain::FirstFile() 0 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/spring2019/torus-1/pass2/dst/train/nSidis/nSidis_006683.hipo
+	 read 10949659 events from which 10949265 passed filtering conditions.
+HipoChain::NextFile() 1 out of 1
+HipoChain::FirstFile() 1 out of 1
+myAnalysis: Real Time = 1871.94 seconds Cpu Time = 574.86 seconds
+Data are saved in /volatile/clas12/valla/sidis/sidis_full_RGA_spring2019_006683.root
+471.125u 109.803s 31:24.41 30.8%	0+0k 74154112+6658672io 414pf+0w

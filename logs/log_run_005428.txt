@@ -1,0 +1,37 @@
+
+Processing sidis/make_tree_25_01.cxx("RGA_fall2018_torus+1_lists/list_005428.txt")...
+Reading the file list
+Reading the list of filenames RGA_fall2018_torus+1_lists/list_005428.txt
+fOutName is: /volatile/clas12/valla/sidis/sidis_full_RGA_fall2018_torus+1_005428.root
+HipoChain 
+The condition target_position does not exist for run 5428.
+The condition target_polarization does not exist for run 5428.
+The condition test does not exist for run 5428.
+The condition temperature does not exist for run 5428.
+The condition daq_comment does not exist for run 5428.
+The condition daq_config does not exist for run 5428.
+The condition daq_setup does not exist for run 5428.
+The condition daq_trigger does not exist for run 5428.
+TFile**		rcdb.root	
+ TFile*		rcdb.root	
+  KEY: clas12root::TRcdbVals	Run_5428;1	5428
+HipoChain::FirstFile() -1 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+The condition target_position does not exist for run 5428.
+The condition target_polarization does not exist for run 5428.
+The condition test does not exist for run 5428.
+The condition temperature does not exist for run 5428.
+The condition daq_comment does not exist for run 5428.
+The condition daq_config does not exist for run 5428.
+The condition daq_setup does not exist for run 5428.
+The condition daq_trigger does not exist for run 5428.
+HipoChain::NextFile() 0 out of 1
+HipoChain::FirstFile() 0 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus+1/pass2/train/nSidis/nSidis_005428.hipo
+	 read 8704728 events from which 8704494 passed filtering conditions.
+HipoChain::NextFile() 1 out of 1
+HipoChain::FirstFile() 1 out of 1
+myAnalysis: Real Time = 1095.24 seconds Cpu Time = 328.39 seconds
+Data are saved in /volatile/clas12/valla/sidis/sidis_full_RGA_fall2018_torus+1_005428.root
+266.310u 67.713s 18:21.49 30.3%	0+0k 48781264+3354656io 15pf+0w

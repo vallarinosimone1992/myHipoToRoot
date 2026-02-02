@@ -1,0 +1,328 @@
+
+Processing analysis.cxx("lists/run_005182.txt")...
+Reading the file list
+Reading the list of filenames lists/run_005182.txt
+fOutName is: /volatile/clas12/valla/rich_efficiency_output/run_005182.root
+HipoChain::FirstFile() -1 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+The condition target_position does not exist for run 5182.
+The condition target_polarization does not exist for run 5182.
+The condition test does not exist for run 5182.
+The condition temperature does not exist for run 5182.
+The condition daq_comment does not exist for run 5182.
+The condition daq_config does not exist for run 5182.
+The condition daq_setup does not exist for run 5182.
+The condition daq_trigger does not exist for run 5182.
+clas12databases::initQA pass = latest run =5182
+HipoChain::NextFile() 0 out of 44
+HipoChain::FirstFile() 0 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00000-00004.hipo
+	 read 427523 events from which 210693 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2397.11 nC
+HipoChain::NextFile() 1 out of 44
+HipoChain::FirstFile() 1 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00005-00009.hipo
+	 read 427436 events from which 210843 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2481.23 nC
+HipoChain::NextFile() 2 out of 44
+HipoChain::FirstFile() 2 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00010-00014.hipo
+	 read 427798 events from which 211306 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2476.38 nC
+HipoChain::NextFile() 3 out of 44
+HipoChain::FirstFile() 3 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00015-00019.hipo
+	 read 427584 events from which 211348 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 0 nC
+HipoChain::NextFile() 4 out of 44
+HipoChain::FirstFile() 4 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00020-00024.hipo
+	 read 427844 events from which 211310 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2479.11 nC
+HipoChain::NextFile() 5 out of 44
+HipoChain::FirstFile() 5 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00025-00029.hipo
+	 read 428532 events from which 211434 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2115.53 nC
+HipoChain::NextFile() 6 out of 44
+HipoChain::FirstFile() 6 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00030-00034.hipo
+	 read 447901 events from which 217365 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2415.56 nC
+HipoChain::NextFile() 7 out of 44
+HipoChain::FirstFile() 7 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00035-00039.hipo
+	 read 432030 events from which 212855 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 0 nC
+HipoChain::NextFile() 8 out of 44
+HipoChain::FirstFile() 8 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00040-00044.hipo
+	 read 426985 events from which 211361 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2474.25 nC
+HipoChain::NextFile() 9 out of 44
+HipoChain::FirstFile() 9 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00045-00049.hipo
+	 read 428400 events from which 211022 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2491.92 nC
+HipoChain::NextFile() 10 out of 44
+HipoChain::FirstFile() 10 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00050-00054.hipo
+	 read 427569 events from which 211173 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 0 nC
+HipoChain::NextFile() 11 out of 44
+HipoChain::FirstFile() 11 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00055-00059.hipo
+	 read 427226 events from which 211461 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2480.78 nC
+HipoChain::NextFile() 12 out of 44
+HipoChain::FirstFile() 12 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00060-00064.hipo
+	 read 427235 events from which 211419 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2480.61 nC
+HipoChain::NextFile() 13 out of 44
+HipoChain::FirstFile() 13 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00065-00069.hipo
+	 read 428185 events from which 211758 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2478.43 nC
+HipoChain::NextFile() 14 out of 44
+HipoChain::FirstFile() 14 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00070-00074.hipo
+	 read 428063 events from which 211225 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 0 nC
+HipoChain::NextFile() 15 out of 44
+HipoChain::FirstFile() 15 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00075-00079.hipo
+	 read 428229 events from which 211529 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2509.08 nC
+HipoChain::NextFile() 16 out of 44
+HipoChain::FirstFile() 16 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00080-00084.hipo
+	 read 427077 events from which 211034 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2502.6 nC
+HipoChain::NextFile() 17 out of 44
+HipoChain::FirstFile() 17 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00085-00089.hipo
+	 read 428266 events from which 211171 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 0 nC
+HipoChain::NextFile() 18 out of 44
+HipoChain::FirstFile() 18 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00090-00094.hipo
+	 read 448724 events from which 218463 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2080.86 nC
+HipoChain::NextFile() 19 out of 44
+HipoChain::FirstFile() 19 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00095-00099.hipo
+	 read 456533 events from which 219382 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 1939.81 nC
+HipoChain::NextFile() 20 out of 44
+HipoChain::FirstFile() 20 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00100-00104.hipo
+	 read 427898 events from which 211374 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2489.66 nC
+HipoChain::NextFile() 21 out of 44
+HipoChain::FirstFile() 21 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00105-00109.hipo
+	 read 428056 events from which 211457 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2466.77 nC
+HipoChain::NextFile() 22 out of 44
+HipoChain::FirstFile() 22 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00110-00114.hipo
+	 read 428132 events from which 211380 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 0 nC
+HipoChain::NextFile() 23 out of 44
+HipoChain::FirstFile() 23 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00115-00119.hipo
+	 read 427019 events from which 211164 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2461.48 nC
+HipoChain::NextFile() 24 out of 44
+HipoChain::FirstFile() 24 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00120-00124.hipo
+	 read 428534 events from which 211565 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2511.25 nC
+HipoChain::NextFile() 25 out of 44
+HipoChain::FirstFile() 25 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00125-00129.hipo
+	 read 427101 events from which 210784 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 0 nC
+HipoChain::NextFile() 26 out of 44
+HipoChain::FirstFile() 26 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00130-00134.hipo
+	 read 428114 events from which 211284 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2493.23 nC
+HipoChain::NextFile() 27 out of 44
+HipoChain::FirstFile() 27 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00135-00139.hipo
+	 read 427322 events from which 210755 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2472.88 nC
+HipoChain::NextFile() 28 out of 44
+HipoChain::FirstFile() 28 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00140-00144.hipo
+	 read 428475 events from which 211447 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2044 nC
+HipoChain::NextFile() 29 out of 44
+HipoChain::FirstFile() 29 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00145-00149.hipo
+	 read 453439 events from which 220110 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2513.92 nC
+HipoChain::NextFile() 30 out of 44
+HipoChain::FirstFile() 30 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00150-00154.hipo
+	 read 426662 events from which 211113 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 0 nC
+HipoChain::NextFile() 31 out of 44
+HipoChain::FirstFile() 31 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00155-00159.hipo
+	 read 428096 events from which 211862 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2479.29 nC
+HipoChain::NextFile() 32 out of 44
+HipoChain::FirstFile() 32 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00160-00164.hipo
+	 read 427410 events from which 211264 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2509.97 nC
+HipoChain::NextFile() 33 out of 44
+HipoChain::FirstFile() 33 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00165-00169.hipo
+	 read 427962 events from which 211317 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 0 nC
+HipoChain::NextFile() 34 out of 44
+HipoChain::FirstFile() 34 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00170-00174.hipo
+	 read 428361 events from which 211585 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2517.01 nC
+HipoChain::NextFile() 35 out of 44
+HipoChain::FirstFile() 35 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00175-00179.hipo
+	 read 427783 events from which 211164 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2490.51 nC
+HipoChain::NextFile() 36 out of 44
+HipoChain::FirstFile() 36 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00180-00184.hipo
+	 read 428497 events from which 211456 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 0 nC
+HipoChain::NextFile() 37 out of 44
+HipoChain::FirstFile() 37 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00185-00189.hipo
+	 read 427528 events from which 211515 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2485.06 nC
+HipoChain::NextFile() 38 out of 44
+HipoChain::FirstFile() 38 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00190-00194.hipo
+	 read 428310 events from which 211823 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2447.96 nC
+HipoChain::NextFile() 39 out of 44
+HipoChain::FirstFile() 39 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00195-00199.hipo
+	 read 427256 events from which 189904 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 0 nC
+HipoChain::NextFile() 40 out of 44
+HipoChain::FirstFile() 40 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00200-00204.hipo
+	 read 486165 events from which 157872 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2045.84 nC
+HipoChain::NextFile() 41 out of 44
+HipoChain::FirstFile() 41 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00205-00209.hipo
+	 read 450578 events from which 220069 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2039.93 nC
+HipoChain::NextFile() 42 out of 44
+HipoChain::FirstFile() 42 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00210-00214.hipo
+	 read 592032 events from which 211287 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 1340.94 nC
+HipoChain::NextFile() 43 out of 44
+HipoChain::FirstFile() 43 out of 44
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005182/rec_clas_005182.evio.00215-00215.hipo
+	 read 16446 events from which 7161 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 0 nC
+HipoChain::NextFile() 44 out of 44
+HipoChain::FirstFile() 44 out of 44
+myAnalysis: Real Time = 4737.73 seconds Cpu Time = 163.01 seconds
+Data are saved in /volatile/clas12/valla/rich_efficiency_output/run_005182.root

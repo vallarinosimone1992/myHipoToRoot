@@ -1,0 +1,38 @@
+
+Processing sidis/make_tree_25_01.cxx("RGA_fall2018_torus+1_lists/list_005424.txt")...
+Reading the file list
+Reading the list of filenames RGA_fall2018_torus+1_lists/list_005424.txt
+fOutName is: /volatile/clas12/valla/sidis/sidis_full_RGA_fall2018_torus+1_005424.root
+HipoChain 
+The condition target_position does not exist for run 5424.
+The condition target_polarization does not exist for run 5424.
+The condition test does not exist for run 5424.
+The condition temperature does not exist for run 5424.
+The condition daq_comment does not exist for run 5424.
+The condition daq_config does not exist for run 5424.
+The condition daq_setup does not exist for run 5424.
+The condition daq_trigger does not exist for run 5424.
+TFile**		rcdb.root	
+ TFile*		rcdb.root	
+  KEY: clas12root::TRcdbVals	Run_5424;1	5424
+SysError in <TFile::Flush>: error flushing file rcdb.root Stale file handle
+HipoChain::FirstFile() -1 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+The condition target_position does not exist for run 5424.
+The condition target_polarization does not exist for run 5424.
+The condition test does not exist for run 5424.
+The condition temperature does not exist for run 5424.
+The condition daq_comment does not exist for run 5424.
+The condition daq_config does not exist for run 5424.
+The condition daq_setup does not exist for run 5424.
+The condition daq_trigger does not exist for run 5424.
+HipoChain::NextFile() 0 out of 1
+HipoChain::FirstFile() 0 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus+1/pass2/train/nSidis/nSidis_005424.hipo
+	 read 12189605 events from which 12189381 passed filtering conditions.
+HipoChain::NextFile() 1 out of 1
+HipoChain::FirstFile() 1 out of 1
+myAnalysis: Real Time = 1041.96 seconds Cpu Time = 396.65 seconds
+Data are saved in /volatile/clas12/valla/sidis/sidis_full_RGA_fall2018_torus+1_005424.root
+307.612u 94.441s 17:41.69 37.8%	0+0k 71186160+5431368io 1pf+0w

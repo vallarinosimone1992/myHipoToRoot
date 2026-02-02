@@ -1,0 +1,7 @@
+/volatile/clas12/valla/rich_efficiency_output/run_005137.root
+/cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005137/rec_clas_005137.evio.00000-00004.hipo
+/cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005137/rec_clas_005137.evio.00005-00009.hipo
+/cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005137/rec_clas_005137.evio.00010-00014.hipo
+/cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005137/rec_clas_005137.evio.00015-00019.hipo
+/cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005137/rec_clas_005137.evio.00020-00024.hipo
+/cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005137/rec_clas_005137.evio.00025-00026.hipo

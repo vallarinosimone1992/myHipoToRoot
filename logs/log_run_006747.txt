@@ -1,0 +1,38 @@
+
+Processing sidis/make_tree_25_01.cxx("RGA_spring2019_lists/list_006747.txt")...
+Reading the file list
+Reading the list of filenames RGA_spring2019_lists/list_006747.txt
+fOutName is: /volatile/clas12/valla/sidis/sidis_full_RGA_spring2019_006747.root
+HipoChain 
+The condition target_position does not exist for run 6747.
+The condition target_polarization does not exist for run 6747.
+The condition test does not exist for run 6747.
+The condition temperature does not exist for run 6747.
+The condition daq_comment does not exist for run 6747.
+The condition daq_config does not exist for run 6747.
+The condition daq_setup does not exist for run 6747.
+The condition daq_trigger does not exist for run 6747.
+TFile**		rcdb.root	
+ TFile*		rcdb.root	
+  KEY: clas12root::TRcdbVals	Run_6747;1	6747
+SysError in <TFile::Flush>: error flushing file rcdb.root Stale file handle
+HipoChain::FirstFile() -1 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+The condition target_position does not exist for run 6747.
+The condition target_polarization does not exist for run 6747.
+The condition test does not exist for run 6747.
+The condition temperature does not exist for run 6747.
+The condition daq_comment does not exist for run 6747.
+The condition daq_config does not exist for run 6747.
+The condition daq_setup does not exist for run 6747.
+The condition daq_trigger does not exist for run 6747.
+HipoChain::NextFile() 0 out of 1
+HipoChain::FirstFile() 0 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/spring2019/torus-1/pass2/dst/train/nSidis/nSidis_006747.hipo
+	 read 10787536 events from which 10787144 passed filtering conditions.
+HipoChain::NextFile() 1 out of 1
+HipoChain::FirstFile() 1 out of 1
+myAnalysis: Real Time = 1512.14 seconds Cpu Time = 559.51 seconds
+Data are saved in /volatile/clas12/valla/sidis/sidis_full_RGA_spring2019_006747.root
+465.856u 99.066s 25:18.18 37.2%	0+0k 71267832+6530328io 17pf+0w

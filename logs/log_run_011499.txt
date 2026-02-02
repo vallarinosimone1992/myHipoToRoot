@@ -1,0 +1,251 @@
+
+Processing sidis/make_tree_25_01.cxx("RGB_spring2020_lists/list_011499.txt")...
+Reading the file list
+Reading the list of filenames RGB_spring2020_lists/list_011499.txt
+fOutName is: /volatile/clas12/valla/sidis/sidis_full_RGB_spring2020_011499.root
+HipoChain::FirstFile() -1 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+The condition target_position does not exist for run 11499.
+The condition target_polarization does not exist for run 11499.
+The condition test does not exist for run 11499.
+The condition temperature does not exist for run 11499.
+The condition daq_comment does not exist for run 11499.
+The condition daq_config does not exist for run 11499.
+The condition daq_setup does not exist for run 11499.
+The condition daq_trigger does not exist for run 11499.
+clas12databases::initQA pass = latest run =11499
+HipoChain::NextFile() 0 out of 1
+HipoChain::FirstFile() 0 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+ERROR: QADB::Bit() unknown defectName
+ERROR: QADB::SetMaskBit called for unknown bit
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+WARNING: QADB::Query could not find runnum=11499 evnum=0
+for file /cache/clas12/rg-b/production/recon/spring2020/torus-1/pass2/v1/dst/train/sidisdvcs/sidisdvcs_011499.hipo
+	 read 8873320 events from which 8873096 passed filtering conditions.
+	 accumulated charge past QA: 188944 nC
+HipoChain::NextFile() 1 out of 1
+HipoChain::FirstFile() 1 out of 1
+myAnalysis: Real Time = 953.10 seconds Cpu Time = 465.61 seconds
+Data are saved in /volatile/clas12/valla/sidis/sidis_full_RGB_spring2020_011499.root
+336.804u 134.778s 16:01.57 49.0%	0+0k 64416880+9314816io 4613pf+0w

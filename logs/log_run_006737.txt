@@ -1,0 +1,37 @@
+
+Processing sidis/make_tree_25_01.cxx("RGA_spring2019_lists/list_006737.txt")...
+Reading the file list
+Reading the list of filenames RGA_spring2019_lists/list_006737.txt
+fOutName is: /volatile/clas12/valla/sidis/sidis_full_RGA_spring2019_006737.root
+HipoChain 
+The condition target_position does not exist for run 6737.
+The condition target_polarization does not exist for run 6737.
+The condition test does not exist for run 6737.
+The condition temperature does not exist for run 6737.
+The condition daq_comment does not exist for run 6737.
+The condition daq_config does not exist for run 6737.
+The condition daq_setup does not exist for run 6737.
+The condition daq_trigger does not exist for run 6737.
+TFile**		rcdb.root	
+ TFile*		rcdb.root	
+  KEY: clas12root::TRcdbVals	Run_6737;1	6737
+HipoChain::FirstFile() -1 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+The condition target_position does not exist for run 6737.
+The condition target_polarization does not exist for run 6737.
+The condition test does not exist for run 6737.
+The condition temperature does not exist for run 6737.
+The condition daq_comment does not exist for run 6737.
+The condition daq_config does not exist for run 6737.
+The condition daq_setup does not exist for run 6737.
+The condition daq_trigger does not exist for run 6737.
+HipoChain::NextFile() 0 out of 1
+HipoChain::FirstFile() 0 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/spring2019/torus-1/pass2/dst/train/nSidis/nSidis_006737.hipo
+	 read 10507777 events from which 10507392 passed filtering conditions.
+HipoChain::NextFile() 1 out of 1
+HipoChain::FirstFile() 1 out of 1
+myAnalysis: Real Time = 2201.69 seconds Cpu Time = 602.89 seconds
+Data are saved in /volatile/clas12/valla/sidis/sidis_full_RGA_spring2019_006737.root
+472.912u 136.614s 36:53.22 27.5%	0+0k 69937968+6377208io 4398pf+0w

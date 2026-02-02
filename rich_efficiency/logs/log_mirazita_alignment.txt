@@ -1,0 +1,13 @@
+
+Processing analysis.cxx("lists/mirazita_alignment.txt")...
+In file included from input_line_26:1:
+In file included from /w/hallb-scshelf2102/clas12/valla/physics/produce_tree/rich_efficiency/analysis.cxx:24:
+/cvmfs/oasis.opensciencegrid.org/jlab/hallb/clas12/sw/almalinux9-gcc11/local/clas12root/1.8.6b/4.3.0/Clas12Root/HipoChain.h:18:9: error: redefinition of 'HipoChain'
+  class HipoChain : public TNamed {
+        ^
+input_line_28:1:10: note: '/cvmfs/oasis.opensciencegrid.org/jlab/hallb/clas12/sw/almalinux9-gcc11/local/clas12root/1.8.6b/4.3.0/Clas12Root/HipoChain.h' included multiple times, additional include site here
+#include "/cvmfs/oasis.opensciencegrid.org/jlab/hallb/clas12/sw/almalinux9-gcc11/local/clas12root/1.8.6b/4.3.0/Clas12Root/HipoChain.h"
+         ^
+/w/hallb-scshelf2102/clas12/valla/physics/produce_tree/rich_efficiency/analysis.cxx:24:10: note: '/cvmfs/oasis.opensciencegrid.org/jlab/hallb/clas12/sw/almalinux9-gcc11/local/clas12root/1.8.6b/4.3.0/Clas12Root/HipoChain.h' included multiple times, additional include site here
+#include "HipoChain.h"
+         ^

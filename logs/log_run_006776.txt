@@ -1,0 +1,37 @@
+
+Processing sidis/make_tree_25_01.cxx("RGA_spring2019_lists/list_006776.txt")...
+Reading the file list
+Reading the list of filenames RGA_spring2019_lists/list_006776.txt
+fOutName is: /volatile/clas12/valla/sidis/sidis_full_RGA_spring2019_006776.root
+HipoChain 
+The condition target_position does not exist for run 6776.
+The condition target_polarization does not exist for run 6776.
+The condition test does not exist for run 6776.
+The condition temperature does not exist for run 6776.
+The condition daq_comment does not exist for run 6776.
+The condition daq_config does not exist for run 6776.
+The condition daq_setup does not exist for run 6776.
+The condition daq_trigger does not exist for run 6776.
+TFile**		rcdb.root	
+ TFile*		rcdb.root	
+  KEY: clas12root::TRcdbVals	Run_6776;1	6776
+HipoChain::FirstFile() -1 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+The condition target_position does not exist for run 6776.
+The condition target_polarization does not exist for run 6776.
+The condition test does not exist for run 6776.
+The condition temperature does not exist for run 6776.
+The condition daq_comment does not exist for run 6776.
+The condition daq_config does not exist for run 6776.
+The condition daq_setup does not exist for run 6776.
+The condition daq_trigger does not exist for run 6776.
+HipoChain::NextFile() 0 out of 1
+HipoChain::FirstFile() 0 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/spring2019/torus-1/pass2/dst/train/nSidis/nSidis_006776.hipo
+	 read 9424713 events from which 9424384 passed filtering conditions.
+HipoChain::NextFile() 1 out of 1
+HipoChain::FirstFile() 1 out of 1
+myAnalysis: Real Time = 1092.54 seconds Cpu Time = 404.96 seconds
+Data are saved in /volatile/clas12/valla/sidis/sidis_full_RGA_spring2019_006776.root
+315.238u 95.391s 18:30.28 36.9%	0+0k 62753640+5727736io 583pf+0w

@@ -1,0 +1,47 @@
+
+Processing sidis/make_tree_25_01.cxx("RGA_fall2018_lists/list_005220.txt")...
+Reading the file list
+Reading the list of filenames RGA_fall2018_lists/list_005220.txt
+fOutName is: /volatile/clas12/valla/sidis/sidis_full_RGA_fall2018_005220.root
+HipoChain 
+The condition target_position does not exist for run 5220.
+The condition target_polarization does not exist for run 5220.
+The condition test does not exist for run 5220.
+The condition temperature does not exist for run 5220.
+The condition beam_current_request does not exist for run 5220.
+The condition daq_comment does not exist for run 5220.
+The condition daq_config does not exist for run 5220.
+The condition daq_setup does not exist for run 5220.
+The condition daq_trigger does not exist for run 5220.
+The condition operators does not exist for run 5220.
+The condition run_type does not exist for run 5220.
+The condition target does not exist for run 5220.
+The condition user_comment does not exist for run 5220.
+TFile**		rcdb.root	
+ TFile*		rcdb.root	
+  KEY: clas12root::TRcdbVals	Run_5220;1	5220
+HipoChain::FirstFile() -1 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+The condition target_position does not exist for run 5220.
+The condition target_polarization does not exist for run 5220.
+The condition test does not exist for run 5220.
+The condition temperature does not exist for run 5220.
+The condition beam_current_request does not exist for run 5220.
+The condition daq_comment does not exist for run 5220.
+The condition daq_config does not exist for run 5220.
+The condition daq_setup does not exist for run 5220.
+The condition daq_trigger does not exist for run 5220.
+The condition operators does not exist for run 5220.
+The condition run_type does not exist for run 5220.
+The condition target does not exist for run 5220.
+The condition user_comment does not exist for run 5220.
+HipoChain::NextFile() 0 out of 1
+HipoChain::FirstFile() 0 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/train/nSidis/nSidis_005220.hipo
+	 read 5829870 events from which 5829659 passed filtering conditions.
+HipoChain::NextFile() 1 out of 1
+HipoChain::FirstFile() 1 out of 1
+myAnalysis: Real Time = 1274.97 seconds Cpu Time = 323.08 seconds
+Data are saved in /volatile/clas12/valla/sidis/sidis_full_RGA_fall2018_005220.root
+263.601u 65.970s 21:27.83 25.5%	0+0k 42634416+3497624io 5095pf+0w

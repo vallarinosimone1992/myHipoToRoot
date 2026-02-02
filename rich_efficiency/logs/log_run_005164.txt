@@ -1,0 +1,55 @@
+
+Processing analysis.cxx("lists/run_005164.txt")...
+Reading the file list
+Reading the list of filenames lists/run_005164.txt
+fOutName is: /volatile/clas12/valla/rich_efficiency_output/run_005164.root
+HipoChain::FirstFile() -1 out of 5
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+The condition target_position does not exist for run 5164.
+The condition target_polarization does not exist for run 5164.
+The condition test does not exist for run 5164.
+The condition temperature does not exist for run 5164.
+The condition daq_comment does not exist for run 5164.
+The condition daq_config does not exist for run 5164.
+The condition daq_setup does not exist for run 5164.
+The condition daq_trigger does not exist for run 5164.
+clas12databases::initQA pass = latest run =5164
+HipoChain::NextFile() 0 out of 5
+HipoChain::FirstFile() 0 out of 5
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005164/rec_clas_005164.evio.00000-00004.hipo
+	 read 388532 events from which 192215 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2690.83 nC
+HipoChain::NextFile() 1 out of 5
+HipoChain::FirstFile() 1 out of 5
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005164/rec_clas_005164.evio.00005-00009.hipo
+	 read 388339 events from which 191916 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 2718.62 nC
+HipoChain::NextFile() 2 out of 5
+HipoChain::FirstFile() 2 out of 5
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005164/rec_clas_005164.evio.00010-00014.hipo
+	 read 389372 events from which 192733 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 0 nC
+HipoChain::NextFile() 3 out of 5
+HipoChain::FirstFile() 3 out of 5
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005164/rec_clas_005164.evio.00015-00019.hipo
+	 read 388775 events from which 192419 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 1183.17 nC
+HipoChain::NextFile() 4 out of 5
+HipoChain::FirstFile() 4 out of 5
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/dst/recon/005164/rec_clas_005164.evio.00020-00021.hipo
+	 read 102286 events from which 50455 passed filtering conditions.
+WARNING: the charge stored in the Pass 1 QADB for Run Groups A, B, K, and M is NOT quite correct, and may be off by ~1%, depending on the particular runs! This will be fixed for their Pass 2 data sets.
+	 accumulated charge past QA: 0 nC
+HipoChain::NextFile() 5 out of 5
+HipoChain::FirstFile() 5 out of 5
+myAnalysis: Real Time = 434.39 seconds Cpu Time =  14.39 seconds
+Data are saved in /volatile/clas12/valla/rich_efficiency_output/run_005164.root

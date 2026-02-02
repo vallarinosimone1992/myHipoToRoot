@@ -1,0 +1,9 @@
+/volatile/clas12/valla/sidis/simulation_22GeV_sidis.root
+/w/hallb-scshelf2102/clas12/pecar/RICH/gemcSim/clas12-rich-sim/clas12Tags-dev/recoFiles/DIS/default/harut_22GeV_fullEv/RECO_DIS_vardefault_harut22GeV_fullEv_2.hipo
+/w/hallb-scshelf2102/clas12/pecar/RICH/gemcSim/clas12-rich-sim/clas12Tags-dev/recoFiles/DIS/default/harut_22GeV_fullEv/RECO_DIS_vardefault_harut22GeV_fullEv_3.hipo
+/w/hallb-scshelf2102/clas12/pecar/RICH/gemcSim/clas12-rich-sim/clas12Tags-dev/recoFiles/DIS/default/harut_22GeV_fullEv/RECO_DIS_vardefault_harut22GeV_fullEv_4.hipo
+/w/hallb-scshelf2102/clas12/pecar/RICH/gemcSim/clas12-rich-sim/clas12Tags-dev/recoFiles/DIS/default/harut_22GeV_fullEv/RECO_DIS_vardefault_harut22GeV_fullEv_5.hipo
+/w/hallb-scshelf2102/clas12/pecar/RICH/gemcSim/clas12-rich-sim/clas12Tags-dev/recoFiles/DIS/default/harut_22GeV_fullEv/RECO_DIS_vardefault_harut22GeV_fullEv_6.hipo
+/w/hallb-scshelf2102/clas12/pecar/RICH/gemcSim/clas12-rich-sim/clas12Tags-dev/recoFiles/DIS/default/harut_22GeV_fullEv/RECO_DIS_vardefault_harut22GeV_fullEv_7.hipo
+/w/hallb-scshelf2102/clas12/pecar/RICH/gemcSim/clas12-rich-sim/clas12Tags-dev/recoFiles/DIS/default/harut_22GeV_fullEv/RECO_DIS_vardefault_harut22GeV_fullEv_8.hipo
+/w/hallb-scshelf2102/clas12/pecar/RICH/gemcSim/clas12-rich-sim/clas12Tags-dev/recoFiles/DIS/default/harut_22GeV_fullEv/RECO_DIS_vardefault_harut22GeV_fullEv_9.hipo

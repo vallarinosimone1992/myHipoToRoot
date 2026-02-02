@@ -1,0 +1,37 @@
+
+Processing sidis/make_tree_25_01.cxx("RGA_spring2019_lists/list_006706.txt")...
+Reading the file list
+Reading the list of filenames RGA_spring2019_lists/list_006706.txt
+fOutName is: /volatile/clas12/valla/sidis/sidis_full_RGA_spring2019_006706.root
+HipoChain 
+The condition target_position does not exist for run 6706.
+The condition target_polarization does not exist for run 6706.
+The condition test does not exist for run 6706.
+The condition temperature does not exist for run 6706.
+The condition daq_comment does not exist for run 6706.
+The condition daq_config does not exist for run 6706.
+The condition daq_setup does not exist for run 6706.
+The condition daq_trigger does not exist for run 6706.
+TFile**		rcdb.root	
+ TFile*		rcdb.root	
+  KEY: clas12root::TRcdbVals	Run_6706;1	6706
+HipoChain::FirstFile() -1 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+The condition target_position does not exist for run 6706.
+The condition target_polarization does not exist for run 6706.
+The condition test does not exist for run 6706.
+The condition temperature does not exist for run 6706.
+The condition daq_comment does not exist for run 6706.
+The condition daq_config does not exist for run 6706.
+The condition daq_setup does not exist for run 6706.
+The condition daq_trigger does not exist for run 6706.
+HipoChain::NextFile() 0 out of 1
+HipoChain::FirstFile() 0 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/spring2019/torus-1/pass2/dst/train/nSidis/nSidis_006706.hipo
+	 read 10284223 events from which 10283856 passed filtering conditions.
+HipoChain::NextFile() 1 out of 1
+HipoChain::FirstFile() 1 out of 1
+myAnalysis: Real Time = 2704.44 seconds Cpu Time = 531.48 seconds
+Data are saved in /volatile/clas12/valla/sidis/sidis_full_RGA_spring2019_006706.root
+434.696u 102.847s 45:16.91 19.7%	0+0k 68649272+6233680io 436pf+0w

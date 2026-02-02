@@ -1,0 +1,38 @@
+
+Processing sidis/make_tree_25_01.cxx("RGA_fall2018_lists/list_005373.txt")...
+Reading the file list
+Reading the list of filenames RGA_fall2018_lists/list_005373.txt
+fOutName is: /volatile/clas12/valla/sidis/sidis_full_RGA_fall2018_005373.root
+HipoChain 
+The condition target_position does not exist for run 5373.
+The condition target_polarization does not exist for run 5373.
+The condition test does not exist for run 5373.
+The condition temperature does not exist for run 5373.
+The condition daq_comment does not exist for run 5373.
+The condition daq_config does not exist for run 5373.
+The condition daq_setup does not exist for run 5373.
+The condition daq_trigger does not exist for run 5373.
+TFile**		rcdb.root	
+ TFile*		rcdb.root	
+  KEY: clas12root::TRcdbVals	Run_5373;1	5373
+SysError in <TFile::Flush>: error flushing file rcdb.root Stale file handle
+HipoChain::FirstFile() -1 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+The condition target_position does not exist for run 5373.
+The condition target_polarization does not exist for run 5373.
+The condition test does not exist for run 5373.
+The condition temperature does not exist for run 5373.
+The condition daq_comment does not exist for run 5373.
+The condition daq_config does not exist for run 5373.
+The condition daq_setup does not exist for run 5373.
+The condition daq_trigger does not exist for run 5373.
+HipoChain::NextFile() 0 out of 1
+HipoChain::FirstFile() 0 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/train/nSidis/nSidis_005373.hipo
+	 read 6003161 events from which 6002905 passed filtering conditions.
+HipoChain::NextFile() 1 out of 1
+HipoChain::FirstFile() 1 out of 1
+myAnalysis: Real Time = 1243.66 seconds Cpu Time = 301.93 seconds
+Data are saved in /volatile/clas12/valla/sidis/sidis_full_RGA_fall2018_005373.root
+264.220u 43.519s 20:50.41 24.6%	0+0k 41025832+3621920io 7pf+0w

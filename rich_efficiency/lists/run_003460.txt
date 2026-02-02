@@ -1,0 +1,10 @@
+/volatile/clas12/valla/rich_efficiency_output/run_003460.root
+/cache/clas12/rg-a/production/recon/spring2018/10.59gev/torus-1/pass1/dst/recon/003460/rec_clas_003460.evio.00000-00009.hipo
+/cache/clas12/rg-a/production/recon/spring2018/10.59gev/torus-1/pass1/dst/recon/003460/rec_clas_003460.evio.00010-00019.hipo
+/cache/clas12/rg-a/production/recon/spring2018/10.59gev/torus-1/pass1/dst/recon/003460/rec_clas_003460.evio.00020-00029.hipo
+/cache/clas12/rg-a/production/recon/spring2018/10.59gev/torus-1/pass1/dst/recon/003460/rec_clas_003460.evio.00030-00039.hipo
+/cache/clas12/rg-a/production/recon/spring2018/10.59gev/torus-1/pass1/dst/recon/003460/rec_clas_003460.evio.00040-00049.hipo
+/cache/clas12/rg-a/production/recon/spring2018/10.59gev/torus-1/pass1/dst/recon/003460/rec_clas_003460.evio.00050-00059.hipo
+/cache/clas12/rg-a/production/recon/spring2018/10.59gev/torus-1/pass1/dst/recon/003460/rec_clas_003460.evio.00060-00069.hipo
+/cache/clas12/rg-a/production/recon/spring2018/10.59gev/torus-1/pass1/dst/recon/003460/rec_clas_003460.evio.00070-00079.hipo
+/cache/clas12/rg-a/production/recon/spring2018/10.59gev/torus-1/pass1/dst/recon/003460/rec_clas_003460.evio.00080-00084.hipo

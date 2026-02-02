@@ -1,0 +1,5 @@
+/volatile/clas12/valla/rich_efficiency_output/mirazita_alignment_ft.root
+/w/hallb-scshelf2102/clas12/mirazita/RICH/connor/Alignment/all-rich/RecoFullRunsCalib/torus-1/nSidis_005038.hipo
+/w/hallb-scshelf2102/clas12/mirazita/RICH/connor/Alignment/all-rich/RecoFullRunsCalib/torus-1/nSidis_005046.hipo
+/w/hallb-scshelf2102/clas12/mirazita/RICH/connor/Alignment/all-rich/RecoFullRunsCalib/torus-1/nSidis_005117.hipo
+/w/hallb-scshelf2102/clas12/mirazita/RICH/connor/Alignment/all-rich/RecoFullRunsCalib/torus-1/nSidis_005126.hipo

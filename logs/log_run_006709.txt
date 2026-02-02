@@ -1,0 +1,37 @@
+
+Processing sidis/make_tree_25_01.cxx("RGA_spring2019_lists/list_006709.txt")...
+Reading the file list
+Reading the list of filenames RGA_spring2019_lists/list_006709.txt
+fOutName is: /volatile/clas12/valla/sidis/sidis_full_RGA_spring2019_006709.root
+HipoChain 
+The condition target_position does not exist for run 6709.
+The condition target_polarization does not exist for run 6709.
+The condition test does not exist for run 6709.
+The condition temperature does not exist for run 6709.
+The condition daq_comment does not exist for run 6709.
+The condition daq_config does not exist for run 6709.
+The condition daq_setup does not exist for run 6709.
+The condition daq_trigger does not exist for run 6709.
+TFile**		rcdb.root	
+ TFile*		rcdb.root	
+  KEY: clas12root::TRcdbVals	Run_6709;1	6709
+HipoChain::FirstFile() -1 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+The condition target_position does not exist for run 6709.
+The condition target_polarization does not exist for run 6709.
+The condition test does not exist for run 6709.
+The condition temperature does not exist for run 6709.
+The condition daq_comment does not exist for run 6709.
+The condition daq_config does not exist for run 6709.
+The condition daq_setup does not exist for run 6709.
+The condition daq_trigger does not exist for run 6709.
+HipoChain::NextFile() 0 out of 1
+HipoChain::FirstFile() 0 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/spring2019/torus-1/pass2/dst/train/nSidis/nSidis_006709.hipo
+	 read 7783882 events from which 7783598 passed filtering conditions.
+HipoChain::NextFile() 1 out of 1
+HipoChain::FirstFile() 1 out of 1
+myAnalysis: Real Time = 2540.89 seconds Cpu Time = 418.22 seconds
+Data are saved in /volatile/clas12/valla/sidis/sidis_full_RGA_spring2019_006709.root
+339.536u 84.784s 42:33.51 16.6%	0+0k 52478016+4732488io 1170pf+0w

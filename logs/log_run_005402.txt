@@ -1,0 +1,36 @@
+
+Processing sidis/make_tree_25_01.cxx("RGA_fall2018_lists/list_005402.txt")...
+Reading the file list
+Reading the list of filenames RGA_fall2018_lists/list_005402.txt
+fOutName is: /volatile/clas12/valla/sidis/sidis_full_RGA_fall2018_005402.root
+HipoChain 
+The condition target_position does not exist for run 5402.
+The condition target_polarization does not exist for run 5402.
+The condition test does not exist for run 5402.
+The condition temperature does not exist for run 5402.
+The condition daq_comment does not exist for run 5402.
+The condition daq_config does not exist for run 5402.
+The condition daq_setup does not exist for run 5402.
+The condition daq_trigger does not exist for run 5402.
+TFile**		rcdb.root	
+ TFile*		rcdb.root	
+  KEY: clas12root::TRcdbVals	Run_5402;1	5402
+HipoChain::FirstFile() -1 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+The condition target_position does not exist for run 5402.
+The condition target_polarization does not exist for run 5402.
+The condition test does not exist for run 5402.
+The condition temperature does not exist for run 5402.
+The condition daq_comment does not exist for run 5402.
+The condition daq_config does not exist for run 5402.
+The condition daq_setup does not exist for run 5402.
+The condition daq_trigger does not exist for run 5402.
+HipoChain::NextFile() 0 out of 1
+HipoChain::FirstFile() 0 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus-1/pass2/main/train/nSidis/nSidis_005402.hipo
+	 read 611267 events from which 611240 passed filtering conditions.
+HipoChain::NextFile() 1 out of 1
+HipoChain::FirstFile() 1 out of 1
+myAnalysis: Real Time = 132.90 seconds Cpu Time =  30.42 seconds
+Data are saved in /volatile/clas12/valla/sidis/sidis_full_RGA_fall2018_005402.root

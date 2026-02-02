@@ -1,0 +1,8 @@
+
+Processing analysis.cxx("lists/run_005117.txt")...
+Reading the file list
+Reading the list of filenames lists/run_005117.txt
+fOutName is: /volatile/clas12/valla/rich_efficiency_output/run_005117.root
+HipoChain::FirstFile() -1 out of 242
+malloc(): unaligned tcache chunk detected
+Abort (core dumped)

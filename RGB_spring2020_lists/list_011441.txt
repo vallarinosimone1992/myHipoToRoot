@@ -1,0 +1,2 @@
+/volatile/clas12/valla/sidis/sidis_full_RGB_spring2020_011441.root
+/cache/clas12/rg-b/production/recon/spring2020/torus-1/pass2/v1/dst/train/sidisdvcs/sidisdvcs_011441.hipo

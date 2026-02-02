@@ -1,0 +1,112 @@
+
+Processing sidis/make_tree_25_01.cxx("RGB_spring2020_lists/list_011330.txt")...
+Reading the file list
+Reading the list of filenames RGB_spring2020_lists/list_011330.txt
+fOutName is: /volatile/clas12/valla/sidis/sidis_full_RGB_spring2020_011330.root
+HipoChain::FirstFile() -1 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+The condition target_position does not exist for run 11330.
+The condition target_polarization does not exist for run 11330.
+The condition test does not exist for run 11330.
+The condition temperature does not exist for run 11330.
+The condition daq_comment does not exist for run 11330.
+The condition daq_config does not exist for run 11330.
+The condition daq_setup does not exist for run 11330.
+The condition daq_trigger does not exist for run 11330.
+clas12databases::initQA pass = latest run =11330
+HipoChain::NextFile() 0 out of 1
+HipoChain::FirstFile() 0 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+ERROR: QADB::Bit() unknown defectName
+ERROR: QADB::SetMaskBit called for unknown bit
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+WARNING: QADB::Query could not find runnum=11330 evnum=0
+for file /cache/clas12/rg-b/production/recon/spring2020/torus-1/pass2/v1/dst/train/sidisdvcs/sidisdvcs_011330.hipo
+	 read 6347855 events from which 6347769 passed filtering conditions.
+	 accumulated charge past QA: 135603 nC
+HipoChain::NextFile() 1 out of 1
+HipoChain::FirstFile() 1 out of 1
+myAnalysis: Real Time = 396.54 seconds Cpu Time = 324.73 seconds
+Data are saved in /volatile/clas12/valla/sidis/sidis_full_RGB_spring2020_011330.root
+236.018u 95.010s 6:47.68 81.1%	0+0k 40926320+6348352io 3950pf+0w

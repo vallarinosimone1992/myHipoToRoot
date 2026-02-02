@@ -1,0 +1,37 @@
+
+Processing sidis/make_tree_25_01.cxx("RGA_spring2019_lists/list_006744.txt")...
+Reading the file list
+Reading the list of filenames RGA_spring2019_lists/list_006744.txt
+fOutName is: /volatile/clas12/valla/sidis/sidis_full_RGA_spring2019_006744.root
+HipoChain 
+The condition target_position does not exist for run 6744.
+The condition target_polarization does not exist for run 6744.
+The condition test does not exist for run 6744.
+The condition temperature does not exist for run 6744.
+The condition daq_comment does not exist for run 6744.
+The condition daq_config does not exist for run 6744.
+The condition daq_setup does not exist for run 6744.
+The condition daq_trigger does not exist for run 6744.
+TFile**		rcdb.root	
+ TFile*		rcdb.root	
+  KEY: clas12root::TRcdbVals	Run_6744;1	6744
+HipoChain::FirstFile() -1 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+The condition target_position does not exist for run 6744.
+The condition target_polarization does not exist for run 6744.
+The condition test does not exist for run 6744.
+The condition temperature does not exist for run 6744.
+The condition daq_comment does not exist for run 6744.
+The condition daq_config does not exist for run 6744.
+The condition daq_setup does not exist for run 6744.
+The condition daq_trigger does not exist for run 6744.
+HipoChain::NextFile() 0 out of 1
+HipoChain::FirstFile() 0 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/spring2019/torus-1/pass2/dst/train/nSidis/nSidis_006744.hipo
+	 read 8011258 events from which 8010966 passed filtering conditions.
+HipoChain::NextFile() 1 out of 1
+HipoChain::FirstFile() 1 out of 1
+myAnalysis: Real Time = 795.94 seconds Cpu Time = 342.18 seconds
+Data are saved in /volatile/clas12/valla/sidis/sidis_full_RGA_spring2019_006744.root
+268.985u 79.041s 13:31.77 42.8%	0+0k 52260312+4848360io 0pf+0w

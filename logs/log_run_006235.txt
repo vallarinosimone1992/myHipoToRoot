@@ -1,0 +1,32 @@
+Loading clas12/5.2
+  Loading requirement: ced/1.7.2 coatjava/11.1.1 mon12/7.10 qadb/3.1.0
+    denoise/4.2.0
+
+Processing sidis/make_tree_25_01.cxx("RGB_spring2019_lists/list_006235.txt")...
+Reading the file list
+Reading the list of filenames RGB_spring2019_lists/list_006235.txt
+fOutName is: /volatile/clas12/valla/sidis/sidis_full_RGB_spring2019_006235.root
+HipoChain::FirstFile() -1 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+The condition target_position does not exist for run 6235.
+The condition target_polarization does not exist for run 6235.
+The condition test does not exist for run 6235.
+The condition temperature does not exist for run 6235.
+The condition daq_comment does not exist for run 6235.
+The condition daq_config does not exist for run 6235.
+The condition daq_setup does not exist for run 6235.
+The condition daq_trigger does not exist for run 6235.
+clas12databases::initQA pass = latest run =6235
+HipoChain::NextFile() 0 out of 1
+HipoChain::FirstFile() 0 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+ERROR: QADB::Bit() unknown defectName
+ERROR: QADB::SetMaskBit called for unknown bit
+for file /cache/clas12/rg-b/production/recon/spring2019/torus-1/pass2/v0/dst/train/sidisdvcs/sidisdvcs_006235.hipo
+	 read 7102412 events from which 7102194 passed filtering conditions.
+	 accumulated charge past QA: 177089 nC
+HipoChain::NextFile() 1 out of 1
+HipoChain::FirstFile() 1 out of 1
+myAnalysis: Real Time = 1518.44 seconds Cpu Time = 453.90 seconds
+Data are saved in /volatile/clas12/valla/sidis/sidis_full_RGB_spring2019_006235.root
+342.122u 117.274s 25:24.42 30.1%	0+0k 48814016+7585784io 12pf+0w

@@ -1,0 +1,37 @@
+
+Processing sidis/make_tree_25_01.cxx("RGA_fall2018_torus+1_lists/list_005548.txt")...
+Reading the file list
+Reading the list of filenames RGA_fall2018_torus+1_lists/list_005548.txt
+fOutName is: /volatile/clas12/valla/sidis/sidis_full_RGA_fall2018_torus+1_005548.root
+HipoChain 
+The condition target_position does not exist for run 5548.
+The condition target_polarization does not exist for run 5548.
+The condition test does not exist for run 5548.
+The condition temperature does not exist for run 5548.
+The condition daq_comment does not exist for run 5548.
+The condition daq_config does not exist for run 5548.
+The condition daq_setup does not exist for run 5548.
+The condition daq_trigger does not exist for run 5548.
+TFile**		rcdb.root	
+ TFile*		rcdb.root	
+  KEY: clas12root::TRcdbVals	Run_5548;1	5548
+HipoChain::FirstFile() -1 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+The condition target_position does not exist for run 5548.
+The condition target_polarization does not exist for run 5548.
+The condition test does not exist for run 5548.
+The condition temperature does not exist for run 5548.
+The condition daq_comment does not exist for run 5548.
+The condition daq_config does not exist for run 5548.
+The condition daq_setup does not exist for run 5548.
+The condition daq_trigger does not exist for run 5548.
+HipoChain::NextFile() 0 out of 1
+HipoChain::FirstFile() 0 out of 1
+Warning , hipo::schema getEntryOrder(const char *name) item :detector not found, for bank RICH::Particle data for this item is not valid 
+for file /cache/clas12/rg-a/production/recon/fall2018/torus+1/pass2/train/nSidis/nSidis_005548.hipo
+	 read 13114755 events from which 13114485 passed filtering conditions.
+HipoChain::NextFile() 1 out of 1
+HipoChain::FirstFile() 1 out of 1
+myAnalysis: Real Time = 1891.23 seconds Cpu Time = 588.16 seconds
+Data are saved in /volatile/clas12/valla/sidis/sidis_full_RGA_fall2018_torus+1_005548.root
+463.880u 131.186s 31:43.35 31.2%	0+0k 82493208+5902048io 4382pf+0w
